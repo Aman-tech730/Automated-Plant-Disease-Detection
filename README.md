@@ -26,7 +26,7 @@
 <summary><b>Confusion matrix</b></summary>
 
 ![Confusion matrix](screenshots/confusion_matrix.png)
-<deatils>
+
 
 ## 🔄 How it works
 ```mermaid
