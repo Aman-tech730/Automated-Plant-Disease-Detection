@@ -22,11 +22,11 @@
 |---|---|
 | ![App](screenshots/app.png) | ![Grad-CAM](screenshots/gradcam.png) |
 
-<details>
+
 <summary><b>Confusion matrix</b></summary>
 
 ![Confusion matrix](screenshots/confusion_matrix.png)
-<details>
+
 
 ## 🔄 How it works
 ```mermaid
